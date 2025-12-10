@@ -83,7 +83,7 @@ header {
     gap:32px;    
 }
 .con1-card{
-   background-color: rgb(240, 106, 217);
+   background: linear-gradient(135deg, #000000, #c28eec);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -91,7 +91,7 @@ header {
     color: white;
 }
 .con2-card{
-    background-color: rgb(203, 150, 253);
+  background: linear-gradient(135deg, #000000, #f01293);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -99,7 +99,7 @@ header {
     color: white; 
 }
 .con3-card{
-  background-color: rgba(34, 238, 211, 0.774);
+background: linear-gradient(135deg, #000000, #2beaf8);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -107,7 +107,7 @@ header {
     color: white;   
 }
 .con4-card{
-   background-color: rgba(37, 200, 245, 0.774);
+   background: linear-gradient(135deg, #000000, #2a87f1);
     padding: 32px;
     border-radius: 10px;
     text-align: center;
@@ -121,6 +121,7 @@ header {
    align-items: center;
    justify-content: center;
    text-align: center;
+    background: linear-gradient(135deg, #000000, #ba77f0);
 }
 .selec-content h2{
      font-size: 48px;
@@ -147,7 +148,7 @@ header {
 }
 .productos-section{
     padding: 64px 5%;
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 0 auto; 
 }
 .section-title{
@@ -229,7 +230,7 @@ font-size: 24px;
     font-weight: bold;
 }
 .footer-section h3{
-    color: #c9d60d;
+    color: #ffffff;
     margin-bottom: 16px;
     text-align: center;
 }
@@ -242,6 +243,11 @@ font-size: 24px;
     text-align: center;
     padding-top: 32px;
     border-top: 1px solid #03a81e;
+}
+footer{
+ background: linear-gradient(135deg, #000000, #c28eec);
+     color: #ffffff;
+     padding: 48px 5%;
 }
 /*RESPONSIVE*/
 /*Pantallas menores a 768px */
